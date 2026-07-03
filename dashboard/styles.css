@@ -1,0 +1,19 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 2rem;
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+#status {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #1e293b;
+  border-radius: 8px;
+}
